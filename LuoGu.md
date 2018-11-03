@@ -2,7 +2,7 @@
 [**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
 是一个**你谷**的客户端类  
 它包含以下构造器:  
-* constructor(val client : HttpClient = HttpClients.createDefault())  
+* constructor(val client : HttpClient = defaultClient)  
     接收一个 `HttpClient` 对象, 用于进行 HTTP 请求
 
 它拥有以下字段:  
