@@ -8,7 +8,7 @@
 它包含以下字段:  
 * username : String  
     返回用户名
-* introduction : Element
+* introduction : Element  
     返回个性签名的 `Element` 对象, 需要自行处理  
 * passedProblems : List\<Problem\>  
     返回通过的题目列表  
