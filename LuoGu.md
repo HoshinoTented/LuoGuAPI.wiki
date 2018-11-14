@@ -2,12 +2,12 @@
 [**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
 是一个**你谷**的客户端类  
 它包含以下构造器:  
-* constructor(val client : HttpClient = defaultClient)  
-    接收一个 `HttpClient` 对象, 用于进行 HTTP 请求
+* constructor(val client : OkHttpClient = defaultClient)  
+    接收一个 `OkHttpClient` 对象, 用于进行 HTTP 请求
 
 它拥有以下字段:  
-* homePage : HttpEntity  
-    返回一个**你谷**主页的 `HttpEntity` 对象
+* homePage : String  
+    返回一个**你谷**主页的 html 代码
 * csrfToken : String  
     返回一个 `csrf-token`, 在很多地方都要用到这个 token  
 * sliderPhotos : List\<Pair\<String, String\>\>  
