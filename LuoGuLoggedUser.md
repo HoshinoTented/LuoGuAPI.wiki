@@ -1,9 +1,9 @@
 # LuoGuLoggerUser
-[LuoGuLoggedUser](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGuLoggedUser.kt)
+[LoggedUser](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LoggedUser.kt)
 是一个已登录的**你谷**用户对象  
-它继承于 [LuoGuUser](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGuUser.kt)  
+它继承于 [User](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/User.kt)  
 它包含以下构造器:  
-* constructor(val luogu : LuoGu, uid : String) : LuoGuUser(uid)  
+* constructor(val luogu : LuoGu, uid : String) : User(uid)  
     接收一个**你谷**客户端 `luogu` 和一个用户 id `uid`  
 
 它拥有以下字段:
@@ -35,8 +35,8 @@
 ```java
 /* import ... */
 
-public class LuoGuLoggedUserSample {
-    public void sample(LuoGuLoggedUser user) {
+public class LoggedUserSample {
+    public void sample(LoggedUser user) {
     	user.paste("你好, 洛谷");       //提交一个剪切板
     	user.postBenben("刷存在感");    //发射一条犇犇
     }	

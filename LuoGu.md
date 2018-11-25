@@ -16,8 +16,8 @@
     `Pair.second` 是 *图片链接*
 * practiceList : List\<PracticeBlock\>  
     返回一个 `试炼块` 列表  
-* loggedUser : LuoGuLoggedUser  
-    返回一个**当前客户端**的 `LuoGuLoggedUser` 对象  
+* loggedUser : LoggedUser  
+    返回一个**当前客户端**的 `LoggedUser` 对象  
     即已经登录的用户  
     如果没有登录的用户, 则会抛出 `LuoGuException`
     
@@ -29,7 +29,7 @@
     `account` 为账号  
     `password` 为密码  
     `verifyCode` 为验证码, 可以通过 `verifyCode(out : OutputStream) : Unit` 得到  
-    返回一个 `LuoGuLoggedUser`, 即在本客户端登录的用户对象  
+    返回一个 `LoggedUser`, 即在本客户端登录的用户对象  
 * publicBenben(page : Int = 1) : List\<LuoGuComment\>  
     返回第 page 页的公开犇犇列表  
 * problemList(page : Int = 1, filter : ProblemSearchConfig = ProblemSearchConfig()) : List\<Problem\>  
@@ -49,7 +49,7 @@ class Example {
     	String verifyCode = new Scanner(System.in).nextLine();
     	
     	//登录
-    	LuoGuLoggedUser user = luogu.login("123456", "abcdef", "vrfc");
+    	LoggedUser user = luogu.login("123456", "abcdef", "vrfc");
     }
 }
 ```

@@ -1,5 +1,5 @@
-# LuoGuUser
-[LuoGuUser](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGuUser.kt)
+# User
+[User](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/User.kt)
 是一个 **你谷** 的通用用户类  
 它包含以下构造器:  
 * constructor(val uid : String)  
