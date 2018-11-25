@@ -14,6 +14,8 @@
     返回通过的题目列表  
 * triedProblems : List\<Problem\>  
     返回尝试过的题目列表  
+* gugugu : Int  
+    返回咕值
     
 它重写了以下方法:  
 * equals
