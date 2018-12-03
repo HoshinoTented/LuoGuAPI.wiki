@@ -1,4 +1,3 @@
-# LuoGuLoggerUser
 [LoggedUser](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/user/LoggedUser.kt)
 是一个已登录的**你谷**用户对象  
 它继承于 [User](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/user/User.kt)  

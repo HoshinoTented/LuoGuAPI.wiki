@@ -1,4 +1,3 @@
-# User
 [User](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/user/User.kt)
 是一个 **你谷** 的通用用户类  
 它包含以下构造器:  

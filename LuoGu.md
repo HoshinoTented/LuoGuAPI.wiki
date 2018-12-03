@@ -1,4 +1,3 @@
-# LuoGu
 [**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
 是一个**你谷**的客户端类  
 它包含以下构造器:  
