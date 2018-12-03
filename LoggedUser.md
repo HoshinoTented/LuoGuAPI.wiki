@@ -12,7 +12,7 @@
 它拥有以下方法:
 * signIn() : Unit  
     签到
-* benben(type : BenBenType, page : Int = 1) : List\<Comment\>  
+* getBenben(type : BenBenType, page : Int = 1) : List\<Comment\>  
     返回第 page 页的 type 犇犇列表  
 * postPaste(code : String, public : Boolean = true) : Paste  
     提交一个剪贴板, 其中  
