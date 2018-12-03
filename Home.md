@@ -1,5 +1,4 @@
-# 这是首页
-这是内容  
-```
-这是一个代码块
-```
+# LuoGuAPI
+
+[org.hoshino9.luogu](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu)  
+[org.hoshino9.luogu.user](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.user)
