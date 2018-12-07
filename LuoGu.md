@@ -1,6 +1,6 @@
 [**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
 是一个**你谷**的客户端类  
-它包含以下构造器:  
+它拥有以下构造器:  
 * constructor(val client : OkHttpClient = defaultClient)  
     接收一个 `OkHttpClient` 对象, 用于进行 HTTP 请求
 
