@@ -1,6 +1,6 @@
 ## Packages
 [org.hoshino9.luogu.user](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.user)  
-[org.hoshino9.luogu.bean](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.bean)  
+[org.hoshino9.luogu.data](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.bean)  
 [org.hoshino9.luogu.benben](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.benben)  
 [org.hoshino9.luogu.problems](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.problems)  
 [org.hoshino9.luogu.results](https://github.com/HoshinoTented/LuoGuAPI/wiki/org.hoshino9.luogu.results)  
