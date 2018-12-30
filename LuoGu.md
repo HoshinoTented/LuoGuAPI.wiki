@@ -1,4 +1,4 @@
-[**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/src/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
+[**LuoGu**](https://github.com/HoshinoTented/LuoGuAPI/blob/master/api/main/kotlin/org/hoshino9/luogu/LuoGu.kt)
 是一个**你谷**的客户端类  
 它拥有以下构造器:  
 * constructor(val client : OkHttpClient = defaultClient)  
