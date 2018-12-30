@@ -21,13 +21,13 @@ kotlinc -cp luogu-<version number>.jar:luogu-<version number>-dependencies.jar
     
     之后在 `Kotlin REPL` 运行以下代码
     ```kotlin
-    import LuoGu
+    import org.hoshino9.luogu.LuoGu
     val luogu = LuoGu("您的__client_id", "您的_uid")
     ```
 2. 账号密码登录  
     首先您需要获取验证码:  
     ```kotlin
-    import LuoGu
+    import org.hoshino9.luogu.LuoGu
     import java.io.File
 
     val luogu = LuoGu()

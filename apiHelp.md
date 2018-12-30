@@ -5,4 +5,4 @@
 
 对于 `POST` 的API, 除了需要 `GET` 所需要的之外, 还需要拥有以下 `Cookie`:    
 * referer: 调用API所在的页面
-* x-csrf-token: `OAuth` 的 `csrf-token`, 可以在 **你谷** 首页的 `<header>` 获取到  
+* x-csrf-token: `OAuth` 的 `csrf-token`, 可以在 **你谷** 首页的 `<head>` 获取到  
